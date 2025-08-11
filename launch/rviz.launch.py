@@ -10,7 +10,7 @@ from launch.substitutions import LaunchConfiguration, PythonExpression
 
 def generate_launch_description():
     share_dir = get_package_share_directory('minim5robo_bridge')
-    rviz_config_file = os.path.join(share_dir, 'rviz','test.rviz')
+    rviz_config_file = os.path.join(share_dir, 'rviz','minim5robo_deck.rviz')
     rviz2_node = launch_ros.actions.Node(
         package='rviz2',
         executable='rviz2',

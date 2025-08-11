@@ -48,14 +48,14 @@ def generate_launch_description():
             output="screen",
             respawn=True,
         ),
-        # Node(
-        #     package='manual_controller',
-        #     executable='manual_controller',
-        #     namespace='',
-        #     output="screen",
-        #     parameters=[os.path.join(pkg_dir, "config", "manual_controller_param.yaml")],
-        #     respawn=True,
-        # ),
+        Node(
+            package='manual_controller',
+            executable='manual_controller',
+            namespace='',
+            output="screen",
+            parameters=[os.path.join(pkg_dir, "config", "steamdeck_manual_controller_param.yaml")],
+            respawn=True,
+        ),
         Node(
             package='joy',
             executable='joy_node',
